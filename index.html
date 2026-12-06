@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ЗЕРНО И ГЛИНА — ремесленная кофейня</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            shell: '#FAF6F0',
+            sand: '#F2EAE0',
+            line: '#E2D5C3',
+            cocoa: '#2A211C',
+            terra: '#C86D44',
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    ::selection {
+      background: #C86D44;
+      color: #FAF6F0;
+    }
+  </style>
+</head>
+
+<body class="bg-shell font-sans text-cocoa antialiased">
+
+  <!-- ======================= ШАПКА ======================= -->
+  <header class="sticky top-0 z-50 border-b border-line/70 bg-shell/85 backdrop-blur-md">
+    <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-6 lg:px-8">
+
+      <!-- Логотип -->
+      <a href="#" class="group flex items-center gap-3">
+        <span class="text-terra transition-transform duration-300 group-hover:-rotate-6">
+          <svg class="h-8 w-8 sm:h-9 sm:w-9" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g transform="rotate(-30 20 20)">
+              <ellipse cx="20" cy="20" rx="10" ry="15" stroke="currentColor" stroke-width="1.7" />
+              <path d="M20 6.5 C14 14 26 26 20 33.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+            </g>
+          </svg>
+        </span>
+        <span class="font-display whitespace-nowrap text-[17px] font-semibold tracking-[0.14em] sm:text-[22px] lg:text-2xl">
+          ЗЕРНО И ГЛИНА
+        </span>
+      </a>
+
+      <!-- Навигация -->
+      <nav class="hidden items-center gap-9 md:flex">
+        <a href="#menu" class="text-[15px] text-cocoa/70 transition-colors hover:text-cocoa">Меню</a>
+        <a href="#about" class="text-[15px] text-cocoa/70 transition-colors hover:text-cocoa">О нас</a>
+        <a href="#places" class="text-[15px] text-cocoa/70 transition-colors hover:text-cocoa">Адреса</a>
+      </nav>
+
+      <!-- CTA -->
+      <a href="#places"
+         class="rounded-full bg-terra px-4 py-2 text-xs font-medium text-shell transition-colors duration-200 hover:bg-[#b25e37] sm:px-6 sm:py-3 sm:text-sm">
+        Забронировать столик
+      </a>
+    </div>
+  </header>
+
+  <!-- ======================= ОСНОВНОЙ КОНТЕНТ ======================= -->
+  <main class="relative overflow-hidden">
+
+    <!-- мягкое свечение фона -->
+    <div class="pointer-events-none absolute inset-0 -z-10">
+      <div class="absolute -left-40 top-0 h-[520px] w-[520px] rounded-full bg-[radial-gradient(circle,rgba(200,109,68,0.07),transparent_65%)]"></div>
+      <div class="absolute -right-32 top-24 h-[560px] w-[560px] rounded-full bg-[radial-gradient(circle,rgba(226,213,195,0.55),transparent_70%)]"></div>
+    </div>
+
+    <!-- ======================= HERO ======================= -->
+    <section class="mx-auto max-w-7xl px-5 pb-10 pt-14 sm:px-6 sm:pt-20 lg:px-8 lg:pt-24">
+      <div class="grid items-center gap-14 lg:grid-cols-2 lg:gap-16">
+
+        <!-- ---------- ЛЕВАЯ ЧАСТЬ ---------- -->
+        <div class="relative">
+
+          <!-- бейдж -->
+          <div class="mb-7 inline-flex items-center gap-2.5 rounded-full border border-line bg-sand/70 px-4 py-1.5">
+            <span class="h-1.5 w-1.5 rounded-full bg-terra"></span>
+            <span class="text-[10.5px] font-medium uppercase tracking-[0.2em] text-cocoa/60">
+              Ремесленная кофейня · с 2018
+            </span>
+          </div>
+
+          <!-- заголовок -->
+          <h1 class="font-display text-[44px] font-semibold leading-[1.02] tracking-[-0.01em] sm:text-6xl lg:text-[76px]">
+            Кофе с характером<br />
+            <span class="italic text-terra">земли</span> и ремесла
+          </h1>
+
+          <!-- текст -->
+          <p class="mt-7 max-w-md text-[16px] leading-relaxed text-cocoa/65 sm:text-[17px]">
+            Обжариваем зерно маленькими партиями и подаём его в глиняной посуде ручной работы.
+            Тихое место, где пахнет свежим хлебом, тёплым деревом и утренним кофе.
+          </p>
+
+          <!-- кнопки -->
+          <div class="mt-9 flex flex-wrap items-center gap-3 sm:gap-4">
+            <a href="#menu"
+               class="group inline-flex items-center gap-2.5 rounded-full bg-terra px-7 py-3.5 text-sm font-medium text-shell transition-colors duration-200 hover:bg-[#b25e37] sm:px-8 sm:py-4">
+              Смотреть меню
+              <svg class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" viewBox="0 0 24 24" fill="none">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+
+            <a href="#menu"
+               class="inline-flex items-center gap-2.5 rounded-full border border-cocoa/20 px-7 py-3.5 text-sm font-medium transition-colors duration-200 hover:border-cocoa/35 hover:bg-sand sm:px-8 sm:py-4">
+              <svg class="h-4 w-4 text-terra" viewBox="0 0 24 24" fill="none">
+                <path d="M6 8h12l-1.2 11a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="M9 8V6a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+              Заказать с собой
+            </a>
+          </div>
+
+          <!-- мини-подпись -->
+          <div class="mt-10 flex items-center gap-3 text-[12.5px] text-cocoa/45">
+            <svg class="h-4 w-4 text-terra/70" viewBox="0 0 24 24" fill="none">
+              <path d="M12 3c3 4 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6 5-10Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+            </svg>
+            Своя обжарка · керамика ручной работы · без суеты
+          </div>
+        </div>
+
+        <!-- ---------- ПРАВАЯ ЧАСТЬ: КАРТОЧКА-ВИТРИНА ---------- -->
+        <div class="relative">
+          <div class="relative overflow-hidden rounded-3xl border border-line bg-sand p-5 shadow-[0_18px_50px_-30px_rgba(42,33,28,0.35)] sm:p-7">
+
+            <!-- этно-узор в углу карточки -->
+            <svg class="pointer-events-none absolute -right-14 -top-14 h-64 w-64 opacity-80" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <pattern id="ethnoCard" width="40" height="40" patternUnits="userSpaceOnUse">
+                  <path d="M20 1 L39 20 L20 39 L1 20 Z" fill="none" stroke="#E2D5C3" stroke-width="1" />
+                </pattern>
+                <radialGradient id="fadeCard" cx="100%" cy="0%" r="85%">
+                  <stop offset="0%" stop-color="#fff" stop-opacity="0.95" />
+                  <stop offset="100%" stop-color="#fff" stop-opacity="0" />
+                </radialGradient>
+                <mask id="maskCard">
+                  <rect width="100%" height="100%" fill="url(#fadeCard)" />
+                </mask>
+              </defs>
+              <rect width="100%" height="100%" fill="url(#ethnoCard)" mask="url(#maskCard)" />
+            </svg>
+
+            <!-- бейдж рейтинга -->
+            <div class="absolute left-5 top-5 z-10 inline-flex items-center gap-2 rounded-full border border-line bg-shell/95 px-3.5 py-1.5 shadow-sm backdrop-blur sm:left-6 sm:top-6 sm:px-4 sm:py-2">
+              <span class="text-[13px] leading-none text-terra">★</span>
+              <span class="text-[13px] font-semibold leading-none">4.9</span>
+              <span class="h-3 w-px bg-line"></span>
+              <span class="text-[11px] leading-none text-cocoa/60">на Яндекс Картах</span>
+            </div>
+
+            <!-- ИЛЛЮСТРАЦИЯ -->
+            <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg"
+                 class="relative mx-auto block h-auto w-full max-w-[420px]" role="img"
+                 aria-label="Иллюстрация чашки кофе и колоска пшеницы">
+              <!-- декоративные окружности -->
+              <circle cx="200" cy="200" r="176" stroke="#E2D5C3" stroke-width="1" />
+              <circle cx="200" cy="200" r="156" stroke="#E2D5C3" stroke-width="1" stroke-dasharray="2 7" stroke-linecap="round" />
+
+              <!-- КОЛОСОК -->
+              <g transform="translate(78,332)">
+                <path d="M0 0 C-4 -52 -2 -104 8 -152" stroke="#C86D44" stroke-width="1.8" stroke-linecap="round" />
+                <g fill="#EADFCF" stroke="#C86D44" stroke-width="1.4" stroke-linejoin="round">
+                  <path d="M-2 -48 C-14 -50 -21 -58 -20 -70 C-9 -66 -2 -58 -2 -48 Z" />
+                  <path d="M0 -48 C12 -50 19 -58 18 -70 C7 -66 0 -58 0 -48 Z" />
+                  <path d="M-1 -82 C-13 -84 -20 -92 -19 -104 C-8 -100 -1 -92 -1 -82 Z" />
+                  <path d="M1 -82 C13 -84 20 -92 19 -104 C8 -100 1 -92 1 -82 Z" />
+                  <path d="M2 -114 C-10 -116 -17 -124 -16 -136 C-5 -132 2 -124 2 -114 Z" />
+                  <path d="M4 -114 C16 -116 23 -124 22 -136 C11 -132 4 -124 4 -114 Z" />
+                  <path d="M6 -140 C-1 -148 -2 -160 4 -170 C11 -161 12 -149 6 -140 Z" />
+                </g>
+              </g>
+
+              <!-- РУЧКА ЧАШКИ -->
+              <path d="M281 236 C330 236 334 296 266 296"
+                    stroke="#2A211C" stroke-width="2.5" stroke-linecap="round" fill="none" />
+
+              <!-- БЛЮДЦЕ -->
+              <ellipse cx="205" cy="316" rx="118" ry="17" fill="#EADFCF" stroke="#E2D5C3" stroke-width="1.5" />
+
+              <!-- КОРПУС ЧАШКИ -->
+              <path d="M128 214 L150 306 Q153 316 166 316 H244 Q257 316 260 306 L282 214 Z"
+                    fill="#FAF6F0" stroke="#2A211C" stroke-width="2.5" stroke-linejoin="round" />
+
+              <!-- КОФЕ -->
+              <ellipse cx="205" cy="214" rx="77" ry="15" fill="#C86D44" stroke="#2A211C" stroke-width="2.5" />
+              <ellipse cx="205" cy="214" rx="52" ry="8.5" stroke="#FAF6F0" stroke-width="1.6" opacity="0.75" />
+
+              <!-- ПАР -->
+              <g stroke="#C86D44" stroke-width="2" stroke-linecap="round" opacity="0.85" fill="none">
+                <path d="M175 190 C168 170 182 160 175 140 C170 126 178 118 174 108" />
+                <path d="M205 186 C198 164 212 154 205 134 C200 118 208 110 204 98" />
+                <path d="M235 190 C228 170 242 160 235 140 C230 126 238 118 234 108" />
+              </g>
+
+              <!-- маленькие этно-акценты -->
+              <circle cx="316" cy="128" r="3" fill="#C86D44" opacity="0.45" />
+              <circle cx="86" cy="120" r="2.4" fill="#C86D44" opacity="0.35" />
+              <path d="M296 74 L304 66 L312 74 L304 82 Z" stroke="#C86D44" stroke-width="1.2" opacity="0.45" fill="none" />
+            </svg>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- этно-разделитель -->
+      <div class="mt-16 sm:mt-20">
+        <svg class="block h-5 w-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <pattern id="ethnoBand" width="56" height="20" patternUnits="userSpaceOnUse">
+              <path d="M0 20 L14 4 L28 20 L42 4 L56 20" fill="none" stroke="#E2D5C3" stroke-width="1" />
+              <circle cx="14" cy="4" r="1.6" fill="#C86D44" opacity="0.45" />
+              <circle cx="42" cy="4" r="1.6" fill="#C86D44" opacity="0.45" />
+            </pattern>
+          </defs>
+          <rect width="100%" height="20" fill="url(#ethnoBand)" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ======================= МЕНЮ ======================= -->
+    <section id="menu" class="mx-auto max-w-7xl px-5 pb-24 pt-8 sm:px-6 lg:px-8">
+
+      <div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+        <div>
+          <div class="inline-flex items-center gap-2.5 rounded-full border border-line bg-sand/70 px-4 py-1.5">
+            <span class="h-1.5 w-1.5 rounded-full bg-terra"></span>
+            <span class="text-[10.5px] font-medium uppercase tracking-[0.2em] text-cocoa/60">Меню</span>
+          </div>
+          <h2 class="mt-5 font-display text-4xl font-semibold leading-tight sm:text-5xl">
+            Сварено с вниманием
+          </h2>
+          <p class="mt-4 max-w-lg text-[15px] leading-relaxed text-cocoa/60">
+            Небольшая карта: классика, авторские сочетания и выпечка из соседней пекарни.
+            Всё можно взять с собой.
+          </p>
+        </div>
+
+        <!-- Вкладки-фильтры -->
+        <div id="filters" class="flex flex-wrap gap-2.5">
+          <button type="button" data-filter="all"
+                  class="rounded-full border border-terra bg-terra px-5 py-2.5 text-sm font-medium text-shell transition-colors">
+            Всё
+          </button>
+          <button type="button" data-filter="classic"
+                  class="rounded-full border border-line bg-transparent px-5 py-2.5 text-sm font-medium text-cocoa/70 transition-colors hover:border-cocoa/30 hover:text-cocoa">
+            Классика
+          </button>
+          <button type="button" data-filter="author"
+                  class="rounded-full border border-line bg-transparent px-5 py-2.5 text-sm font-medium text-cocoa/70 transition-colors hover:border-cocoa/30 hover:text-cocoa">
+            Авторский кофе
+          </button>
+          <button type="button" data-filter="bakery"
+                  class="rounded-full border border-line bg-transparent px-5 py-2.5 text-sm font-medium text-cocoa/70 transition-colors hover:border-cocoa/30 hover:text-cocoa">
+            Выпечка
+          </button>
+        </div>
+      </div>
+
+      <!-- Сетка карточек -->
+      <div id="menuGrid" class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+
+        <!-- Карточка 1 -->
+        <article data-category="author" class="flex flex-col rounded-3xl border border-line bg-sand p-6 transition-colors duration-300 hover:border-terra/40">
+          <div class="mb-5 flex items-start justify-between gap-4">
+            <div class="flex h-14 w-14 items-center justify-center rounded-full border border-line bg-shell text-terra">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none">
+                <path d="M20 4C12 4 6 9 6 16c0 2 1 4 2 5 4-1 7-5 8-9 1-3 2-6 4-8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="M6 20c2-5 5-8 9-11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <span class="rounded-full border border-line bg-shell/60 px-3 py-1 text-[10px] font-medium uppercase tracking-[0.16em] text-cocoa/50">
+              Авторский
+            </span>
+          </div>
+          <h3 class="font-display text-2xl font-semibold leading-tight">Раф «Мёд и шалфей»</h3>
+          <p class="mt-2 text-sm leading-relaxed text-cocoa/60">
+            Эспрессо, сливки, мёд и настой шалфея — тёплый и травяной.
+          </p>
+          <div class="mt-auto flex items-center justify-between gap-4 pt-6">
+            <span class="font-display text-2xl font-semibold">390 ₽</span>
+            <button type="button" data-add data-id="raf-honey" data-name="Раф «Мёд и шалфей»" data-price="390"
+                    class="inline-flex items-center gap-1.5 rounded-full bg-terra px-5 py-2.5 text-sm font-medium text-shell transition-colors hover:bg-[#b25e37] active:scale-[0.98]">
+              + В заказ
+            </button>
+          </div>
+        </article>
+
+        <!-- Карточка 2 -->
+        <article data-category="classic" class="flex flex-col rounded-3xl border border-line bg-sand p-6 transition-colors duration-300 hover:border-terra/40">
+          <div class="mb-5 flex items-start justify-between gap-4">
+            <div class="flex h-14 w-14 items-center justify-center rounded-full border border-line bg-shell text-terra">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none">
+                <path d="M5 4h14l-4.5 7v6l-2.5 1.5V11L5 4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="M8 20h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <span class="rounded-full border border-line bg-shell/60 px-3 py-1 text-[10px] font-medium uppercase tracking-[0.16em] text-cocoa/50">
+              Классика
+            </span>
+          </div>
+          <h3 class="font-display text-2xl font-semibold leading-tight">Фильтр Эфиопия</h3>
+          <p class="mt-2 text-sm leading-relaxed text-cocoa/60">
+            Светлая обжарка, ноты бергамота и чёрного чая.
+          </p>
+          <div class="mt-auto flex items-center justify-between gap-4 pt-6">
+            <span class="font-display text-2xl font-semibold">290 ₽</span>
+            <button type="button" data-add data-id="filter-ethiopia" data-name="Фильтр Эфиопия" data-price="290"
+                    class="inline-flex items-center gap-1.5 rounded-full bg-terra px-5 py-2.5 text-sm font-medium text-shell transition-colors hover:bg-[#b25e37] active:scale-[0.98]">
+              + В заказ
+            </button>
+          </div>
+        </article>
+
+        <!-- Карточка 3 -->
+        <article data-category="classic" class="flex flex-col rounded-3xl border border-line bg-sand p-6 transition-colors duration-300 hover:border-terra/40">
+          <div class="mb-5 flex items-start justify-between gap-4">
+            <div class="flex h-14 w-14 items-center justify-center rounded-full border border-line bg-shell text-terra">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none">
+                <path d="M5 9h11v6a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V9Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16" stroke="currentColor" stroke-width="1.6" />
+                <path d="M9 4.5c0-1 .8-1.4.8-2.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <span class="rounded-full border border-line bg-shell/60 px-3 py-1 text-[10px] font-medium uppercase tracking-[0.16em] text-cocoa/50">
+              Классика
+            </span>
+          </div>
+          <h3 class="font-display text-2xl font-semibold leading-tight">Капучино</h3>
+          <p class="mt-2 text-sm leading-relaxed text-cocoa/60">
+            Плотное молоко, шоколадная горчинка и бархатная пенка.
+          </p>
+          <div class="mt-auto flex items-center justify-between gap-4 pt-6">
+            <span class="font-display text-2xl font-semibold">320 ₽</span>
+            <button type="button" data-add data-id="cappuccino" data-name="Капучино" data-price="320"
+                    class="inline-flex items-center gap-1.5 rounded-full bg-terra px-5 py-2.5 text-sm font-medium text-shell transition-colors hover:bg-[#b25e37] active:scale-[0.98]">
+              + В заказ
+            </button>
+          </div>
+        </article>
+
+        <!-- Карточка 4 -->
+        <article data-category="author" class="flex flex-col rounded-3xl border border-line bg-sand p-6 transition-colors duration-300 hover:border-terra/40">
+          <div class="mb-5 flex items-start justify-between gap-4">
+            <div class="flex h-14 w-14 items-center justify-center rounded-full border border-line bg-shell text-terra">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none">
+                <path d="M5 9h11v6a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V9Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16" stroke="currentColor" stroke-width="1.6" />
+                <path d="M9 13c1.5-1 3-1 4.5 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <span class="rounded-full border border-line bg-shell/60 px-3 py-1 text-[10px] font-medium uppercase tracking-[0.16em] text-cocoa/50">
+              Авторский
+            </span>
+          </div>
+          <h3 class="font-display text-2xl font-semibold leading-tight">Латте «Глиняная роза»</h3>
+          <p class="mt-2 text-sm leading-relaxed text-cocoa/60">
+            Латте с розовым сиропом и щепоткой кардамона.
+          </p>
+          <div class="mt-auto flex items-center justify-between gap-4 pt-6">
+            <span class="font-display text-2xl font-semibold">370 ₽</span>
+            <button type="button" data-add data-id="latte-rose" data-name="Латте «Глиняная роза»" data-price="370"
+                    class="inline-flex items-center gap-1.5 rounded-full bg-terra px-5 py-2.5 text-sm font-medium text-shell transition-colors hover:bg-[#b25e37] active:scale-[0.98]">
+              + В заказ
+            </button>
+          </div>
+        </article>
+
+        <!-- Карточка 5 -->
+        <article data-category="bakery" class="flex flex-col rounded-3xl border border-line bg-sand p-6 transition-colors duration-300 hover:border-terra/40">
+          <div class="mb-5 flex items-start justify-between gap-4">
+            <div class="flex h-14 w-14 items-center justify-center rounded-full border border-line bg-shell text-terra">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none">
+                <path d="M4 14c3-5 13-5 16 0-3 5-13 5-16 0Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="M8 11c1.5-2 6.5-2 8 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <span class="rounded-full border border-line bg-shell/60 px-3 py-1 text-[10px] font-medium uppercase tracking-[0.16em] text-cocoa/50">
+              Выпечка
+            </span>
+          </div>
+          <h3 class="font-display text-2xl font-semibold leading-tight">Круассан с миндалём</h3>
+          <p class="mt-2 text-sm leading-relaxed text-cocoa/60">
+            Слоёный, с миндальным кремом и лепестками.
+          </p>
+          <div class="mt-auto flex items-center justify-between gap-4 pt-6">
+            <span class="font-display text-2xl font-semibold">240 ₽</span>
+            <button type="button" data-add data-id="croissant-almond" data-name="Круассан с миндалём" data-price="240"
+                    class="inline-flex items-center gap-1.5 rounded-full bg-terra px-5 py-2.5 text-sm font-medium text-shell transition-colors hover:bg-[#b25e37] active:scale-[0.98]">
+              + В заказ
+            </button>
+          </div>
+        </article>
+
+        <!-- Карточка 6 -->
+        <article data-category="bakery" class="flex flex-col rounded-3xl border border-line bg-sand p-6 transition-colors duration-300 hover:border-terra/40">
+          <div class="mb-5 flex items-start justify-between gap-4">
+            <div class="flex h-14 w-14 items-center justify-center rounded-full border border-line bg-shell text-terra">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none">
+                <path d="M4 14c0-5 16-5 16 0-2 4-14 4-16 0Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="M8 11c1-2 7-2 8 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <span class="rounded-full border border-line bg-shell/60 px-3 py-1 text-[10px] font-medium uppercase tracking-[0.16em] text-cocoa/50">
+              Выпечка
+            </span>
+          </div>
+          <h3 class="font-display text-2xl font-semibold leading-tight">Тарт с грушей и тимьяном</h3>
+          <p class="mt-2 text-sm leading-relaxed text-cocoa/60">
+            Песочный тарт с грушей, тимьяном и мёдом.
+          </p>
+          <div class="mt-auto flex items-center justify-between gap-4 pt-6">
+            <span class="font-display text-2xl font-semibold">280 ₽</span>
+            <button type="button" data-add data-id="tart-pear" data-name="Тарт с грушей и тимьяном" data-price="280"
+                    class="inline-flex items-center gap-1.5 rounded-full bg-terra px-5 py-2.5 text-sm font-medium text-shell transition-colors hover:bg-[#b25e37] active:scale-[0.98]">
+              + В заказ
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================= НАШИ ЦЕННОСТИ ======================= -->
+  <section id="about" class="mx-auto max-w-7xl px-5 pb-24 pt-6 sm:px-6 lg:px-8">
+    <div class="mx-auto max-w-2xl text-center">
+      <div class="inline-flex items-center gap-2.5 rounded-full border border-line bg-sand/70 px-4 py-1.5">
+        <span class="h-1.5 w-1.5 rounded-full bg-terra"></span>
+        <span class="text-[10.5px] font-medium uppercase tracking-[0.2em] text-cocoa/60">Наши ценности</span>
+      </div>
+      <h2 class="mt-5 font-display text-4xl font-semibold leading-tight sm:text-5xl">
+        Простое, но важное
+      </h2>
+      <p class="mt-4 text-[15px] leading-relaxed text-cocoa/60">
+        Короткий путь от зерна до чашки — без лишних посредников и компромиссов.
+      </p>
+    </div>
+
+    <div class="mt-10 grid gap-5 md:grid-cols-3">
+
+      <!-- Карточка 1 -->
+      <article class="rounded-3xl border border-line bg-sand p-8">
+        <div class="flex h-16 w-16 items-center justify-center rounded-2xl border border-line bg-shell text-terra">
+          <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2.5c1.5 3.5 5.5 5 5.5 9.5a5.5 5.5 0 0 1-11 0c0-2.2 1.1-3.9 2.4-5.1C10 6 11 4 12 2.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M12 12c.8 1.5 2 2 2 3.5a2 2 0 0 1-4 0c0-1 .6-1.6 1-2.2.4-.4.6-.8 1-1.3Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <h3 class="mt-6 font-display text-2xl font-semibold">Своя обжарка</h3>
+        <p class="mt-3 text-sm leading-relaxed text-cocoa/60">
+          Обжариваем зерно на месте небольшими партиями — так вкус остаётся свежим и предсказуемым.
+        </p>
+      </article>
+
+      <!-- Карточка 2 -->
+      <article class="rounded-3xl border border-line bg-sand p-8">
+        <div class="flex h-16 w-16 items-center justify-center rounded-2xl border border-line bg-shell text-terra">
+          <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2.5c3.5 4.5 6.5 7.5 6.5 11a6.5 6.5 0 0 1-13 0c0-3.5 3-6.5 6.5-11Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M12 10.5l2 1.2v2.3l-2 1.2-2-1.2v-2.3l2-1.2Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <h3 class="mt-6 font-display text-2xl font-semibold">Фермерское молоко и мёд</h3>
+        <p class="mt-3 text-sm leading-relaxed text-cocoa/60">
+          Молоко привозят небольшие хозяйства Подмосковья, мёд — пасека из Рязанской области.
+        </p>
+      </article>
+
+      <!-- Карточка 3 -->
+      <article class="rounded-3xl border border-line bg-sand p-8">
+        <div class="flex h-16 w-16 items-center justify-center rounded-2xl border border-line bg-shell text-terra">
+          <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none">
+            <path d="M8.5 3h7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+            <path d="M9.5 3v3.5c0 1.5-3 3-3 7v3a3 3 0 0 0 3 3h5a3 3 0 0 0 3-3v-3c0-4-3-5.5-3-7V3" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M9 13.5h6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity="0.55" />
+          </svg>
+        </div>
+        <h3 class="mt-6 font-display text-2xl font-semibold">Керамика ручной работы</h3>
+        <p class="mt-3 text-sm leading-relaxed text-cocoa/60">
+          Каждую чашку делает местный керамист — поэтому двух одинаковых не найти.
+        </p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ======================= ЖДЁМ В ГОСТИ ======================= -->
+  <section id="places" class="mx-auto max-w-7xl px-5 pb-20 sm:px-6 lg:px-8">
+    <div class="grid gap-10 md:grid-cols-[1fr_2fr] md:items-start">
+
+      <div>
+        <div class="inline-flex items-center gap-2.5 rounded-full border border-line bg-sand/70 px-4 py-1.5">
+          <span class="h-1.5 w-1.5 rounded-full bg-terra"></span>
+          <span class="text-[10.5px] font-medium uppercase tracking-[0.2em] text-cocoa/60">Адреса</span>
+        </div>
+        <h2 class="mt-5 font-display text-4xl font-semibold leading-tight sm:text-5xl">
+          Ждём в гости
+        </h2>
+        <p class="mt-4 max-w-sm text-[15px] leading-relaxed text-cocoa/60">
+          Две небольшие кофейни в центре — с глиняной посудой, тихой музыкой и свежей выпечкой.
+        </p>
+      </div>
+
+      <div class="grid gap-5 sm:grid-cols-2">
+
+        <!-- Адрес 1 -->
+        <article class="flex flex-col rounded-3xl border border-line bg-sand p-7">
+          <span class="text-[10px] font-medium uppercase tracking-[0.2em] text-cocoa/50">Кофейня №1</span>
+          <h3 class="mt-2 font-display text-2xl font-semibold">На Покровке</h3>
+          <p class="mt-3 text-sm leading-relaxed text-cocoa/60">ул. Покровка, 14, стр. 1</p>
+          <p class="mt-1 text-sm text-cocoa/60">Пн–Вс · 08:00–22:00</p>
+
+          <a href="tel:+74951234567"
+             class="mt-5 inline-flex items-center gap-2 text-sm font-medium text-cocoa transition-colors hover:text-terra">
+            <svg class="h-4 w-4 text-terra" viewBox="0 0 24 24" fill="none">
+              <path d="M5 4h3l1.5 4-2 1.5a12 12 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+            </svg>
+            +7 (495) 123-45-67
+          </a>
+
+          <div class="mt-5 flex flex-wrap gap-2">
+            <a href="https://t.me/zernoiglina" target="_blank" rel="noopener"
+               class="inline-flex items-center gap-2 rounded-full border border-line bg-shell px-4 py-2 text-xs font-medium text-cocoa/80 transition-colors hover:border-terra/40 hover:text-cocoa">
+              <svg class="h-3.5 w-3.5 text-terra" viewBox="0 0 24 24" fill="none">
+                <path d="M22 3 2 10.7l6.4 2.4L11 20l3-4.6 5.5 3.5L22 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                <path d="M8.4 13.1 22 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+              </svg>
+              Telegram
+            </a>
+            <a href="https://wa.me/74951234567" target="_blank" rel="noopener"
+               class="inline-flex items-center gap-2 rounded-full border border-line bg-shell px-4 py-2 text-xs font-medium text-cocoa/80 transition-colors hover:border-terra/40 hover:text-cocoa">
+              <svg class="h-3.5 w-3.5 text-terra" viewBox="0 0 24 24" fill="none">
+                <path d="M20 3.5A9 9 0 1 0 5.2 17.3L4 21l3.8-1.2A9 9 0 0 0 20 3.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                <path d="M8.5 8.5c.4-.8 1.2-.9 1.7 0l.6 1.2c.2.3 0 .7-.2.9l-.7.5c.4 1 1.2 1.8 2.2 2.2l.5-.7c.2-.3.6-.4.9-.2l1.2.6c.9.5.8 1.3 0 1.7-1 .5-2 .5-3-.1-1.3-.7-2.3-1.8-3-3.1-.6-1-.6-2-.1-3Z" fill="currentColor" />
+              </svg>
+              WhatsApp
+            </a>
+          </div>
+        </article>
+
+        <!-- Адрес 2 -->
+        <article class="flex flex-col rounded-3xl border border-line bg-sand p-7">
+          <span class="text-[10px] font-medium uppercase tracking-[0.2em] text-cocoa/50">Кофейня №2</span>
+          <h3 class="mt-2 font-display text-2xl font-semibold">На Никитской</h3>
+          <p class="mt-3 text-sm leading-relaxed text-cocoa/60">Большая Никитская, 24/1</p>
+          <p class="mt-1 text-sm text-cocoa/60">Пн–Пт · 07:30–21:00</p>
+          <p class="text-sm text-cocoa/60">Сб–Вс · 09:00–22:00</p>
+
+          <a href="tel:+74959876543"
+             class="mt-5 inline-flex items-center gap-2 text-sm font-medium text-cocoa transition-colors hover:text-terra">
+            <svg class="h-4 w-4 text-terra" viewBox="0 0 24 24" fill="none">
+              <path d="M5 4h3l1.5 4-2 1.5a12 12 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+            </svg>
+            +7 (495) 987-65-43
+          </a>
+
+          <div class="mt-5 flex flex-wrap gap-2">
+            <a href="https://t.me/zernoiglina" target="_blank" rel="noopener"
+               class="inline-flex items-center gap-2 rounded-full border border-line bg-shell px-4 py-2 text-xs font-medium text-cocoa/80 transition-colors hover:border-terra/40 hover:text-cocoa">
+              <svg class="h-3.5 w-3.5 text-terra" viewBox="0 0 24 24" fill="none">
+                <path d="M22 3 2 10.7l6.4 2.4L11 20l3-4.6 5.5 3.5L22 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                <path d="M8.4 13.1 22 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+              </svg>
+              Telegram
+            </a>
+            <a href="https://wa.me/74959876543" target="_blank" rel="noopener"
+               class="inline-flex items-center gap-2 rounded-full border border-line bg-shell px-4 py-2 text-xs font-medium text-cocoa/80 transition-colors hover:border-terra/40 hover:text-cocoa">
+              <svg class="h-3.5 w-3.5 text-terra" viewBox="0 0 24 24" fill="none">
+                <path d="M20 3.5A9 9 0 1 0 5.2 17.3L4 21l3.8-1.2A9 9 0 0 0 20 3.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                <path d="M8.5 8.5c.4-.8 1.2-.9 1.7 0l.6 1.2c.2.3 0 .7-.2.9l-.7.5c.4 1 1.2 1.8 2.2 2.2l.5-.7c.2-.3.6-.4.9-.2l1.2.6c.9.5.8 1.3 0 1.7-1 .5-2 .5-3-.1-1.3-.7-2.3-1.8-3-3.1-.6-1-.6-2-.1-3Z" fill="currentColor" />
+              </svg>
+              WhatsApp
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= ПОДВАЛ ======================= -->
+  <footer class="border-t border-line/70 bg-sand/40">
+    <div class="mx-auto max-w-7xl px-5 py-10 sm:px-6 lg:px-8">
+      <div class="flex flex-col items-start gap-6 md:flex-row md:items-center md:justify-between">
+
+        <a href="#" class="flex items-center gap-3">
+          <span class="text-terra">
+            <svg class="h-7 w-7" viewBox="0 0 40 40" fill="none">
+              <g transform="rotate(-30 20 20)">
+                <ellipse cx="20" cy="20" rx="10" ry="15" stroke="currentColor" stroke-width="1.7" />
+                <path d="M20 6.5 C14 14 26 26 20 33.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+              </g>
+            </svg>
+          </span>
+          <span class="font-display text-lg font-semibold tracking-[0.14em]">ЗЕРНО И ГЛИНА</span>
+        </a>
+
+        <nav class="flex flex-wrap gap-5 text-sm text-cocoa/60">
+          <a href="#menu" class="transition-colors hover:text-cocoa">Меню</a>
+          <a href="#about" class="transition-colors hover:text-cocoa">О нас</a>
+          <a href="#places" class="transition-colors hover:text-cocoa">Адреса</a>
+          <a href="tel:+74951234567" class="transition-colors hover:text-cocoa">+7 (495) 123-45-67</a>
+        </nav>
+
+        <p class="text-xs text-cocoa/45">© 2026 ЗЕРНО И ГЛИНА. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="h-24"></div>
+
+  <!-- ======================= ПЛАВАЮЩАЯ КОРЗИНА ======================= -->
+  <div id="cartBar"
+       class="pointer-events-none fixed bottom-5 left-1/2 z-40 w-[calc(100%-2rem)] max-w-md -translate-x-1/2 translate-y-24 rounded-full border border-line bg-cocoa p-2 pl-5 pr-2 text-shell opacity-0 shadow-2xl transition-all duration-300 sm:bottom-7 sm:w-auto sm:min-w-[360px]">
+    <div class="flex items-center justify-between gap-5">
+      <div class="flex items-center gap-3 text-sm">
+        <span class="flex h-9 w-9 items-center justify-center rounded-full bg-shell/10">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none">
+            <path d="M6 8h12l-1.2 11a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </span>
+        <div>
+          <span id="cartCount" class="font-semibold">0</span>
+          <span class="text-shell/60">позиций</span>
+        </div>
+      </div>
+      <div class="flex items-center gap-4">
+        <span id="cartTotal" class="font-display text-xl font-semibold">0 ₽</span>
+        <button id="checkoutBtn" type="button"
+                class="rounded-full bg-terra px-5 py-2.5 text-sm font-medium text-shell transition-colors hover:bg-[#b25e37]">
+          Оформить
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================= МОДАЛЬНОЕ ОКНО ПОДТВЕРЖДЕНИЯ ======================= -->
+  <div id="orderModal"
+       class="fixed inset-0 z-50 hidden items-center justify-center bg-cocoa/40 p-4 backdrop-blur-sm">
+    <div class="w-full max-w-md rounded-3xl border border-line bg-shell p-6 shadow-2xl sm:p-8">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span class="text-[10px] font-medium uppercase tracking-[0.2em] text-cocoa/50">Заказ с собой</span>
+          <h3 class="mt-1 font-display text-3xl font-semibold">Почти готово</h3>
+        </div>
+        <button id="closeModalBtn" type="button"
+                class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-line text-cocoa/60 transition-colors hover:border-cocoa/30 hover:text-cocoa"
+                aria-label="Закрыть">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none">
+            <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <p class="mt-3 text-sm leading-relaxed text-cocoa/60">
+        Проверьте состав заказа — мы соберём его на стойке в течение 10 минут.
+      </p>
+
+      <div id="modalItems" class="mt-5 max-h-56 space-y-3 overflow-y-auto border-y border-line py-5 text-sm"></div>
+
+      <div class="mt-5 flex items-center justify-between">
+        <span class="text-cocoa/60">Итого</span>
+        <span id="modalTotal" class="font-display text-2xl font-semibold">0 ₽</span>
+      </div>
+
+      <button id="confirmOrderBtn" type="button"
+              class="mt-6 w-full rounded-full bg-terra px-6 py-3.5 text-sm font-medium text-shell transition-colors hover:bg-[#b25e37]">
+        Подтвердить заказ
+      </button>
+      <button id="cancelModalBtn" type="button"
+              class="mt-2 w-full rounded-full border border-line px-6 py-3.5 text-sm font-medium text-cocoa/70 transition-colors hover:border-cocoa/30 hover:text-cocoa">
+        Вернуться в меню
+      </button>
+    </div>
+  </div>
+
+  <script>
+    // ---------- Форматирование цены ----------
+    const priceFormatter = new Intl.NumberFormat('ru-RU');
+    const formatPrice = (value) => priceFormatter.format(value) + ' ₽';
+
+    // ---------- Фильтры меню ----------
+    const filterButtons = document.querySelectorAll('[data-filter]');
+    const menuCards = document.querySelectorAll('[data-category]');
+
+    const activeFilterClass =
+      'rounded-full border border-terra bg-terra px-5 py-2.5 text-sm font-medium text-shell transition-colors';
+    const inactiveFilterClass =
+      'rounded-full border border-line bg-transparent px-5 py-2.5 text-sm font-medium text-cocoa/70 transition-colors hover:border-cocoa/30 hover:text-cocoa';
+
+    filterButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        const filter = button.dataset.filter;
+
+        filterButtons.forEach((btn) => {
+          btn.className = btn === button ? activeFilterClass : inactiveFilterClass;
+        });
+
+        menuCards.forEach((card) => {
+          const isVisible = filter === 'all' || card.dataset.category === filter;
+          card.classList.toggle('hidden', !isVisible);
+        });
+      });
+    });
+
+    // ---------- Корзина ----------
+    const cart = new Map(); // id -> { name, price, qty }
+
+    const cartBar = document.getElementById('cartBar');
+    const cartCount = document.getElementById('cartCount');
+    const cartTotal = document.getElementById('cartTotal');
+    const checkoutBtn = document.getElementById('checkoutBtn');
+
+    const orderModal = document.getElementById('orderModal');
+    const modalItems = document.getElementById('modalItems');
+    const modalTotal = document.getElementById('modalTotal');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    const cancelModalBtn = document.getElementById('cancelModalBtn');
+    const confirmOrderBtn = document.getElementById('confirmOrderBtn');
+
+    function updateCartBar() {
+      let count = 0;
+      let total = 0;
+
+      cart.forEach((item) => {
+        count += item.qty;
+        total += item.price * item.qty;
+      });
+
+      if (count > 0) {
+        cartBar.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+        cartBar.classList.add('translate-y-0', 'opacity-100');
+      } else {
+        cartBar.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+        cartBar.classList.remove('translate-y-0', 'opacity-100');
+      }
+
+      cartCount.textContent = count;
+      cartTotal.textContent = formatPrice(total);
+    }
+
+    document.querySelectorAll('[data-add]').forEach((button) => {
+      button.addEventListener('click', () => {
+        const id = button.dataset.id;
+        const name = button.dataset.name;
+        const price = Number(button.dataset.price);
+
+        const existing = cart.get(id);
+
+        if (existing) {
+          existing.qty += 1;
+        } else {
+          cart.set(id, { name, price, qty: 1 });
+        }
+
+        updateCartBar();
+      });
+    });
+
+    // ---------- Модальное окно ----------
+    function openOrderModal() {
+      const items = Array.from(cart.values());
+
+      if (items.length === 0) return;
+
+      modalItems.innerHTML = items
+        .map(
+          (item) => `
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <p class="font-medium">${item.name}</p>
+                <p class="text-xs text-cocoa/50">${item.qty} × ${formatPrice(item.price)}</p>
+              </div>
+              <span class="font-medium">${formatPrice(item.qty * item.price)}</span>
+            </div>
+          `
+        )
+        .join('');
+
+      const total = items.reduce((sum, item) => sum + item.price * item.qty, 0);
+      modalTotal.textContent = formatPrice(total);
+
+      orderModal.classList.remove('hidden');
+      orderModal.classList.add('flex');
+    }
+
+    function closeOrderModal() {
+      orderModal.classList.add('hidden');
+      orderModal.classList.remove('flex');
+    }
+
+    checkoutBtn.addEventListener('click', openOrderModal);
+    closeModalBtn.addEventListener('click', closeOrderModal);
+    cancelModalBtn.addEventListener('click', closeOrderModal);
+
+    orderModal.addEventListener('click', (event) => {
+      if (event.target === orderModal) closeOrderModal();
+    });
+
+    confirmOrderBtn.addEventListener('click', () => {
+      cart.clear();
+      updateCartBar();
+      closeOrderModal();
+    });
+
+    // Начальное состояние
+    updateCartBar();
+  </script>
+
+</body>
+</html>
